@@ -1,0 +1,18 @@
+### Listado de historias de arquitectura
+
+
+| Identificador          | Nombre       | Descripción     | Responsable | 
+|------------------------|--------------|-----------------|-------------|
+| [HU001](HU001) | Crear receta | Como administrador quiero poder agregar una receta, para la nueva receta debería poder agregar el nombre, el tiempo de preparación, el número de personas, las calorías por porción y la descripción de las instrucciones de preparación, para poder gestionar una nueva receta.| @Juanpa10    | 
+| [HU002](HU002) | Editar receta | Como administrador quiero poder editar cualquier aspecto de una receta existente como el nombre, el tiempo de preparación el número de personas, calorías por porción e instrucciones de preparación para poder gestionar una receta existente. | @Juanpa10    | 
+| [HU003](HU003) | Eliminar receta | Como administrador quiero poder eliminar una receta existente para poder gestionar las recetas. | @Juanpa10    | 
+| [HU004](HU004) | Listar receta| Como administrador quiero poder ver la lista de las recetas disponibles, para cada receta debería poder ver la información de la receta, la opción de eliminar, la opción de editar y la opción de preparar para gestionar las recetas.  | @Juanpa10    | 
+| [HU005](HU005) | Agregar ingrediente | Como administrador quiero poder agregar un nuevo ingrediente, para el nuevo ingrediente debería poder ingresar el nombre, la unidad de medida y el sitio donde se compra, para poder gestionar nuevos ingredientes.  | @Juanpa10    | 
+| [HU006](HU006) | Editar ingrediente | Como administrador quiero poder editar cualquier información de un ingrediente, para poder gestionar los ingredientes existentes.  | @Juanpa10    | 
+| [HU007](HU007) | Eliminar ingrediente | Como administrador del restaurante, quiero poder eliminar ingredientes del restaurante para tener información actualizada sobre inventario y cantidad. | @FelipeRivera    | 
+| [HU008](HU008) | Listar Ingredientes | Como administrador del restaurante, quiero poder ver la lista de ingredientes disponibles en el restaurante para tener una visión general de los productos que se utilizan, sus cantidades, disponibilidad y sitio de compra. | @FelipeRivera    | 
+| [HU009](HU009) | Registrar ingrediente a una receta | Como administrador del restaurante, quiero poder registrar ingredientes a una receta, para tener información sobre la cantidad a utilizar y su unidad de medida en cada receta. | @FelipeRivera    |
+| [HU010](HU010) | Editar ingrediente de una receta | Como administrador del restaurante, quiero poder editar la información de un ingrediente relacionado con una receta del restaurante para corregir errores o actualizar su información y que esta sea consistente con el negocio. | @FelipeRivera    |
+| [HU011](HU011) | Eliminar ingrediente de una receta | Como administrador del restaurante, quiero poder eliminar ingredientes de una receta para tener información consistente sobre los ingredientes, inventario y sobre el negocio. | @FelipeRivera    |
+| [HU012](HU012) | Listar ingredientes de una receta | Como administrador del restaurante, quiero poder ver la lista de ingredientes de una receta específica para conocer el nombre y cantidad necesaria de cada ingrediente requerido para la preparación. | @FelipeRivera    |
+| [HU013](HU013) | Calcular preparación de una receta | Como administrador del restaurante, quiero poder planificar la preparación de una receta para un número específico de personas, para calcular el tiempo estimado de preparación, las calorías por porción y el costo total de los ingredientes. | @FelipeRivera    |
