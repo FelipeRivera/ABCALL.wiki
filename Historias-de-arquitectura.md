@@ -3,7 +3,6 @@
 | Identificador | Nombre | Descripción | Atributo de Calidad |
 |---------------|--------|-------------|---------------------|
 | HU01 | Identificación de clientes importantes para la empresa | Como gestor de ABCall, cuando se debe identificar rápidamente a los clientes importantes para la empresa, dado que el sistema opera normalmente, quiero ver los datos de los clientes importantes para brindar un trato preferencial. Esto debe cargarse en un máximo de 1.5 segundos desde que se ingresa la identificación del usuario. | Latencia |
-
 | HU02 | Aislamiento de la información de los usuarios de los clientes | Como gestor de ABCall, cuando un sistema externo a la organización intenta atacar para capturar datos de los usuarios dentro del sistema, dado que el sistema opera normalmente, quiero que los datos estén protegidos contra accesos no autorizados. El porcentaje de datos vulnerables debe ser inferior al 2%. | Seguridad |
 
 | HU03 | Capacidad de manejar 100 llamadas por minuto | Como gestor de ABCall, cuando aumente la demanda de llamadas, dado que el sistema opera normalmente, quiero que el sistema sea capaz de incrementar su capacidad de manejo de llamadas, el sistema debe escalar de 50 a 100 llamadas por minuto, garantizando así que la experiencia del cliente no se vea afectada. | Escalabilidad |
