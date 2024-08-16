@@ -10,4 +10,4 @@
 |HU-D-06       |        |Karen Tarazona|
 |HU-D-07       |        |Felipe Rivera|
 |HU-D-08       |        |Felipe Rivera|
-|HU-D-09       |  (https://github.com/FelipeRivera/ABCALL/issues/9)|Felipe Rivera|
+|HU-D-09       | * [Disponibilidad ante sobrecarga](https://github.com/FelipeRivera/ABCALL/issues/9)|Felipe Rivera|
