@@ -11,3 +11,6 @@
 |HU-D-07       | [Reinicio después de una falla](https://github.com/FelipeRivera/ABCALL/issues/7)|Felipe Rivera|
 |HU-D-08       | [Log de respuestas incorrectas](https://github.com/FelipeRivera/ABCALL/issues/8)|Felipe Rivera|
 |HU-D-09       | [Disponibilidad ante sobrecarga](https://github.com/FelipeRivera/ABCALL/issues/9)|Felipe Rivera|
+|HU-D-10       |        |Willian Piarpuzan|
+|HU-D-11       |        |Willian Piarpuzan|
+|HU-D-12       |        |Willian Piarpuzan|
