@@ -8,3 +8,6 @@
 |HU-D-04       |        |Karen Tarazona|
 |HU-D-05       |        |Karen Tarazona|
 |HU-D-06       |        |Karen Tarazona|
+|HU-D-07       |        |Felipe Rivera|
+|HU-D-08       |        |Felipe Rivera|
+|HU-D-09       |  (https://github.com/FelipeRivera/ABCALL/issues/9)|Felipe Rivera|
