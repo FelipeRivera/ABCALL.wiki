@@ -20,16 +20,16 @@ La técnica de validación utilizada ha demostrado ser efectiva para identificar
 **Porcentajes de Respuestas Correctas e Incorrectas:**
 
 - **app_product_service_1:**
-  - Porcentaje de Respuestas Correctas: \(\frac{88}{(88 + 21)} \times 100 \approx 80.0\%\)
-  - Porcentaje de Respuestas Incorrectas: \(\frac{21}{(88 + 21)} \times 100 \approx 20.0\%\)
+  - Porcentaje de Respuestas Correctas: \approx 80.0\%\
+  - Porcentaje de Respuestas Incorrectas: \approx 20.0\%\
 
 - **app_product_service_2:**
-  - Porcentaje de Respuestas Correctas: \(\frac{40}{(40 + 28)} \times 100 \approx 58.8\%\)
-  - Porcentaje de Respuestas Incorrectas: \(\frac{28}{(40 + 28)} \times 100 \approx 41.2\%\)
+  - Porcentaje de Respuestas Correctas: \approx 58.8\%\
+  - Porcentaje de Respuestas Incorrectas: \approx 41.2\%\
 
 - **app_product_service_3:**
-  - Porcentaje de Respuestas Correctas: \(\frac{13}{(13 + 92)} \times 100 \approx 12.4\%\)
-  - Porcentaje de Respuestas Incorrectas: \(\frac{92}{(13 + 92)} \times 100 \approx 87.6\%\)
+  - Porcentaje de Respuestas Correctas: \approx 12.4\%\
+  - Porcentaje de Respuestas Incorrectas: \approx 87.6\%\
 
 **Análisis:**
 
