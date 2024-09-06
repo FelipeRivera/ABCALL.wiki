@@ -5,7 +5,7 @@
 [log_analysis.csv](https://github.com/user-attachments/files/16911735/log_analysis.csv)
 
 ### Grafica
-![log_analysis](https://github.com/user-attachments/assets/0b35e0f1-e524-427b-8b0e-5b3af6a1ab4e)
+![log_analysis](https://github.com/user-attachments/assets/76cc9160-3610-4a00-b98e-3774fb3cf349)
 
 
 ## Conclusión sobre la Técnica de Validación
