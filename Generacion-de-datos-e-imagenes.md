@@ -6,7 +6,7 @@ Para la generación de datos e imágenes en este proyecto, necesitas instalar la
 
 `pandas` es una biblioteca de análisis de datos que proporciona estructuras de datos y herramientas para manipular datos en Python.
 
-Instalación de matplotlib
+### Instalación de matplotlib
 
 matplotlib es una biblioteca de gráficos que permite crear gráficos en 2D a partir de datos en Python.
 
