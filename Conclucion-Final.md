@@ -1,4 +1,4 @@
-## Conclusión
+## Conclusión Final
 
 En conclusión, podemos afirmar que se cumple con la historia de usuario y que la táctica de arquitectura empleada es efectiva para promover la disponibilidad del sistema. Sin embargo, se observan algunas desventajas significativas:
 
