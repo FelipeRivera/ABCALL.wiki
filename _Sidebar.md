@@ -6,4 +6,5 @@
 ----------
 ### Generación de gráficas
 * [Generación de gráficas](https://github.com/FelipeRivera/ABCALL/wiki/Generacion-de-datos-e-imagenes)
+* [Módulo de análisis] (https://github.com/FelipeRivera/ABCALL/wiki/Utilizar-el-modulo-Analyze)
 ----------
