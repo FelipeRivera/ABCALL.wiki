@@ -5,7 +5,7 @@
 * [Listado de historias de Disponibilidad](https://github.com/FelipeRivera/ABCALL/wiki/Historias-de-Usuario-Arquitectura-%E2%80%90-Disponibilidad)
 ----------
 ### Historias de usuario de Seguridad
-* [Listado de historias de Seguridad](https://github.com/FelipeRivera/ABCALL/wiki/Historias-de-Usuario-Arquitectura-%E2%80%90-Disponibilidad)
+* [Listado de historias de Seguridad](https://github.com/FelipeRivera/ABCALL/wiki/Historias-de-usuario-de-Seguridad)
 ----------
 ### Generación de gráficas
 * [Generación de gráficas](https://github.com/FelipeRivera/ABCALL/wiki/Generacion-de-datos-e-imagenes)
