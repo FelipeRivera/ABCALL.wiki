@@ -2,9 +2,9 @@
 
 | Identificador | Nombre |Redacto|
 |---------------|--------|-----------|
-|HU-D-01       | [Reparación frente a omisión de peticiones](https://github.com/FelipeRivera/ABCALL/issues/3) |Juan Pablo Camacho |
-|HU-D-02       | [Disponibilidad en pico de llamadas](https://github.com/FelipeRivera/ABCALL/issues/2) |Juan Pablo Camacho |
-|HU-D-03       | [Disponibilidad 99.99%](https://github.com/FelipeRivera/ABCALL/issues/1) |Juan Pablo Camacho |
+|[HU-S-01](https://github.com/FelipeRivera/ABCALL/issues/13)| Protección de la confidencialidad de la información del cliente | Felipe Rivera |
+|[HU-S-02](https://github.com/FelipeRivera/ABCALL/issues/14)| Detección de suplantación de usuarios | Felipe Rivera |
+|[HU-D-03](https://github.com/FelipeRivera/ABCALL/issues/15)| Garantía de la integridad de la información de los incidentes | Felipe Rivera |
 |HU-D-04       | [Registro de incidencias](https://github.com/FelipeRivera/ABCALL/issues/4)|Karen Tarazona|
 |HU-D-05       | [Identificación de usuario del cliente](https://github.com/FelipeRivera/ABCALL/issues/5)|Karen Tarazona|
 |HU-D-06       | [Tablero de control](https://github.com/FelipeRivera/ABCALL/issues/6)|Karen Tarazona|
