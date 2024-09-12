@@ -11,6 +11,6 @@
 |[HU-S-07](https://github.com/FelipeRivera/ABCALL/issues/19)| Consumo de Microservicios | Andrés Piarpuzan |
 |[HU-S-08](https://github.com/FelipeRivera/ABCALL/issues/20)| Sobrecarga del Sistema | Andrés Piarpuzan |
 |[HU-S-09](https://github.com/FelipeRivera/ABCALL/issues/21)| Divulgación no Autorizada de Información | Andrés Piarpuzan |
-|[HU-D-10]| | Juan Pablo Camacho |
-|[HU-D-11]| | Juan Pablo Camacho |
-|[HU-D-12]| | Juan Pablo Camacho |
+|[HU-S-10]| | Juan Pablo Camacho |
+|[HU-S-11]| | Juan Pablo Camacho |
+|[HU-S-12]| | Juan Pablo Camacho |
