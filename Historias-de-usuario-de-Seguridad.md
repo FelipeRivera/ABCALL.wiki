@@ -6,11 +6,11 @@
 |[HU-S-02](https://github.com/FelipeRivera/ABCALL/issues/14)| Detección de suplantación de usuarios | Felipe Rivera |
 |[HU-S-03](https://github.com/FelipeRivera/ABCALL/issues/15)| Garantía de la integridad de la información de los incidentes | Felipe Rivera |
 |[HU-S-04](https://github.com/FelipeRivera/ABCALL/issues/16)| Log de actualización de datos de los usuarios de los clientes | Karen Tarazona |
-|[HU-S-05](https://github.com/FelipeRivera/ABCALL/issues/17)| Actualización de datos sensibles de los usuarios de los clientes 
-|[HU-S-06](https://github.com/FelipeRivera/ABCALL/issues/18)| Confidencialidad en la transmisión de los datos de los usuarios de los clientes  
-|[HU-S-07](https://github.com/FelipeRivera/ABCALL/issues/19)| Consumo de Microservicios
-|[HU-S-08](https://github.com/FelipeRivera/ABCALL/issues/20)| Sobrecarga del Sistema 
-|[HU-S-09](https://github.com/FelipeRivera/ABCALL/issues/21)| Divulgación no Autorizada de Información 
+|[HU-S-05](https://github.com/FelipeRivera/ABCALL/issues/17)| Actualización de datos sensibles de los usuarios de los clientes | Karen Tarazona |
+|[HU-S-06](https://github.com/FelipeRivera/ABCALL/issues/18)| Confidencialidad en la transmisión de los datos de los usuarios de los clientes | Karen Tarazona |
+|[HU-S-07](https://github.com/FelipeRivera/ABCALL/issues/19)| Consumo de Microservicios | Andrés Piarpuzan |
+|[HU-S-08](https://github.com/FelipeRivera/ABCALL/issues/20)| Sobrecarga del Sistema | Karen Tarazona |
+|[HU-S-09](https://github.com/FelipeRivera/ABCALL/issues/21)| Divulgación no Autorizada de Información | Karen Tarazona |
 |[HU-D-10]| 
 |[HU-D-11]| 
 |[HU-D-12]| 
